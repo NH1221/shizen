@@ -1186,3 +1186,16 @@ For any pass, send the native full 1080p frame and the crop x offset.
   - Kept as a RESERVE only, for a possible future solo home-drill concept; that needs a separate decision.
 - **Re-check pending (ad frames captured):** _tVPUdhD6Bs, jAoZwO9qx54, gBAhX5t-GW4, yPqVw66hzwA.
 - **Gate clarification for the remaining videos:** the room must read as a gym (a training mat floor wide enough for a dive, padded walls or a gym interior). A home room fails on concept fit.
+
+### 33b. 1080p session (8 of 10)
+| Video | Timestamps | Verdict |
+|---|---|---|
+| gBAhX5t-GW4 | 82, 206 s | FAIL gate 4. Burned title and caption on every readable frame (the room itself is a good navy padded wrestling room) |
+| jAoZwO9qx54 | | FAIL gate 6 (720p) |
+| yPqVw66hzwA | | FAIL gate 3 (female lead; leg close-ups) |
+| jYUC3FDIr6c | | FAIL gate 5 (IRON FAITH wall and mat lettering) |
+| exVaTCEVEF0 | | FAIL gate 2 (window and doorway, Fuji logo) |
+| SeKq9JEYzh0 | 249 s | FAIL gate 1 (extreme close-up) |
+
+- **Next:** screen the last 2 within the cap (_tVPUdhD6Bs, QT7dxLzt2JA), with one capture attempt each. An ad block counts as a FAIL.
+- **Then:** if neither passes, PAUSE. No loosening and no new search.
