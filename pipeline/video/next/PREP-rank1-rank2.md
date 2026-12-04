@@ -1119,3 +1119,14 @@ Static locked-off phone footage of two men facing each other in their stances be
 4. No burned text over either body.
 5. At least 720 px wide.
 6. Checked against the posted rooms (C1).
+
+## 31. 20-Short screen result and gate change (4 Dec)
+- **Result:** Instinct screened 20 new Shorts and none passed. The common failures were letterboxed 16:9 footage, burned captions, tiny or cut-off subjects, crowds and lettering. VuGUPDbmNaA was skipped, not reviewed.
+- **Gate change:** the "exactly two adults" gate now also accepts ONE adult man. The other five gates are unchanged.
+- **Why:** solo footwork, stance and sprawl drills are framed head to feet on a static tripod by design. Re-posing is already allowed, so the source frame supplies the room, camera, light and scale.
+- **Solo frames:** the still adds the partner in that room.
+  - This is new for Shizen: the partner has no source body. Nic is to be told.
+  - The pose gate stays waived. Both men are checked for scale against the room.
+- **Next batch:** at most 20 Shorts.
+- **Queries:** "sprawl drill #shorts", "penetration step drill #shorts", "shadow wrestling drill #shorts", "stance and motion solo drill #shorts".
+- **Report line:** unchanged.
