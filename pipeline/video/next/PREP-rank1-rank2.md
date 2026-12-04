@@ -1130,3 +1130,14 @@ Static locked-off phone footage of two men facing each other in their stances be
 - **Next batch:** at most 20 Shorts.
 - **Queries:** "sprawl drill #shorts", "penetration step drill #shorts", "shadow wrestling drill #shorts", "stance and motion solo drill #shorts".
 - **Report line:** unchanged.
+
+## 32. Batch 2 stopped and PAUSE (4 Dec)
+- **Batch 2:** 13 of 20 screened (one or two adults gate) and none passed. Fails were dominated by burned titles and captions, wall and mat lettering, crowds, letterboxing, and small subjects.
+- **Not screened:** the other 7 were not spent, and the "penetration step drill" search returned no Shorts.
+- **Combined:** 33 new Shorts and 0 passes. Native Shorts are almost all captioned or branded at the creator level, so the remaining 7 would very likely add nothing.
+- **Decision:** PAUSE, per section 31. Nothing further is loosened.
+- **Question for Nic (his source rule, not creative input):** may we use 4K (2160p) landscape long-form YouTube footage, cropped to 9:16?
+  - A crop from 4K is 1215x2160, which clears the 720 px gate.
+  - Long-form footage is usually caption-free.
+  - Every other gate stays: a static camera framing the bodies head to feet, a small clean room, no fisheye, windows or crowds, at most one removable logo, one or two adults, and no posted-room match.
+  - If Nic says no: stay paused.
