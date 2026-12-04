@@ -1199,3 +1199,12 @@ For any pass, send the native full 1080p frame and the crop x offset.
 
 - **Next:** screen the last 2 within the cap (_tVPUdhD6Bs, QT7dxLzt2JA), with one capture attempt each. An ad block counts as a FAIL.
 - **Then:** if neither passes, PAUSE. No loosening and no new search.
+
+### 33c. 1080p session closed (10 of 10). PAUSED
+- **Last two:**
+  - _tVPUdhD6Bs: FAIL (ad-blocked; counted per the rule).
+  - QT7dxLzt2JA @ 61, 153, 245 s: FAIL gate 5. "COWBOYS" wall lettering, mat logo, clerestory windows, a third person.
+- **Session result:** 0 passes of 10.
+- **Source search since 4 Dec:** 43 videos (20 Shorts, 13 Shorts, 10 at 1080p) with 0 usable passes. Reserve: rxGj-e1We0Q (home room, solo).
+- **State:** PAUSED. No searches, no loosening, no Flow.
+- **Resume only on Nic's word.** The parking-lot plan (sections 28 and 29) is ready the day a frame clears.
