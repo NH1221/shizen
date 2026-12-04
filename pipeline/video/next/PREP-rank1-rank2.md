@@ -1141,3 +1141,39 @@ Static locked-off phone footage of two men facing each other in their stances be
   - Long-form footage is usually caption-free.
   - Every other gate stays: a static camera framing the bodies head to feet, a small clean room, no fisheye, windows or crowds, at most one removable logo, one or two adults, and no posted-room match.
   - If Nic says no: stay paused.
+
+## 33. Nic: no source above 1080p, ever. Brief for landscape 1080p cropped to 9:16 (4 Dec)
+**Decision:** a 9:16 crop from 1080p landscape (about 608x1080) is ACCEPTED. The gate becomes at least 600x1066 real pixels.
+
+**Why:** since re-posing was allowed, the still fully regenerates and re-poses the people at 768x1376, so the source supplies only the room, camera, light and scale. 608 px is enough for that.
+
+**The main gain:** people OUTSIDE the crop no longer matter, so crowded rooms can pass if a clean 9:16 window exists.
+
+**Sources:**
+- YouTube long-form landscape at 1080p: true 1080p, not upscaled, static tripod.
+- Types: no-gi or wrestling tutorials and drill videos from small gyms.
+- Native Shorts remain allowed.
+- Exclude every video already screened and every posted room.
+
+**Search** (YouTube "Videos" filter, 4 to 20 min):
+- "nogi double leg tutorial"
+- "wrestling stance and motion drill"
+- "sprawl drill tutorial"
+- "bjj solo drills routine"
+
+**Gate, checked on the 9:16 crop window, not the full frame:**
+1. Straight walls (no fisheye); a static camera at chest to waist height.
+2. A small room, with the back wall within a few metres and no window behind the subjects.
+3. One or two adults inside the crop, head to feet with margin, filling at least 40% of the crop height. Nobody else in the crop; people outside it are fine.
+4. No burned text or watermark inside the crop.
+5. At most one flat-wall logo inside the crop; no mat lettering.
+6. At least 600x1066 real pixels.
+7. No match with any posted room.
+
+**Cap:** 10 videos, up to 5 timestamps each. If none passes: PAUSE, with no further loosening.
+
+**Report line:**
+- `ID @ t s, crop x=___: PASS (gates 1 to 7)`, or
+- `FAIL: first failed gate`.
+
+For any pass, send the native full 1080p frame and the crop x offset.
