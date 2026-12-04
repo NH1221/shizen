@@ -1177,3 +1177,12 @@ Static locked-off phone footage of two men facing each other in their stances be
 - `FAIL: first failed gate`.
 
 For any pass, send the native full 1080p frame and the crop x offset.
+
+### 33a. 1080p session, partial (2 of 10)
+- **7igJLHdcg1I @ 259 s: FAIL** (gate 6: 854x480 stream; also wall lettering and a seated crowd).
+- **rxGj-e1We0Q @ 178 to 892 s, crop x=720: gates 1 to 7 PASS, but NOT USED. Concept fit fails.**
+  - It is a home living room (wooden floor, small teal mat, painting, lamp). "Shot from the parking lot" is a gym and open-mat joke that needs a dive of about 2 to 3 m and a gym read.
+  - A partner added into a living room also reads as staged.
+  - Kept as a RESERVE only, for a possible future solo home-drill concept; that needs a separate decision.
+- **Re-check pending (ad frames captured):** _tVPUdhD6Bs, jAoZwO9qx54, gBAhX5t-GW4, yPqVw66hzwA.
+- **Gate clarification for the remaining videos:** the room must read as a gym (a training mat floor wide enough for a dive, padded walls or a gym interior). A home room fails on concept fit.
