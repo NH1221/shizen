@@ -1208,3 +1208,13 @@ For any pass, send the native full 1080p frame and the crop x offset.
 - **Source search since 4 Dec:** 43 videos (20 Shorts, 13 Shorts, 10 at 1080p) with 0 usable passes. Reserve: rxGj-e1We0Q (home room, solo).
 - **State:** PAUSED. No searches, no loosening, no Flow.
 - **Resume only on Nic's word.** The parking-lot plan (sections 28 and 29) is ready the day a frame clears.
+
+## 34. Nic: return to the 21 to 22 Nov method (Instinct captures big batches; Claude judges by eye). Batch A, 30 Shorts at 1080p or below (4 Dec)
+**Deeper-look picks, in order:**
+1. **OBmEau2F5Vc (13).** Two adult men standing, full body, a static chest-level camera, a clean blue and black mat, a black padded wall. One "MMA HOUSTON" wall logo. Check: the logo position vs the heads, and whether the white chevron graphic on the mat is burned in.
+2. **h6BebVglt1g (23, 720p).** A small clean room with blue padded walls and a blue mat; two men full body. "ULTIMAT" pad lettering at the top. The gi does not matter (clothing is replaced). Check: whether the lettering crops out or sits on flat pad.
+3. **5MEgYbkkt40 (1).** Blue mat and blue padded wall, two people full body, chest-level. A small title at the top over the wall; posters at the right edge. The female partner does not matter (fully replaced with a man). Check: whether the posters crop out.
+4. **p96LHyzHL0I (27).** Blue and red mats, a clean room. Check: a crop excluding the seated third man, and the camera height.
+5. **e5whijLv2iY (22).** Solo, a small padded room, full body. Burned title on the wall (top left). Same room as rqlZhfhSZ_w (30). Check: no minors in frame, and the text clear of the body.
+
+**Rest skipped:** crowds or classes, talking heads, overlays over bodies, animation, competition, kids, big lettering, masks, or far-away subjects.
