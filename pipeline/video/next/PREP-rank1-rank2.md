@@ -1265,3 +1265,23 @@ Static locked-off phone footage of two men facing each other in their stances be
 **Edit and post:** cut to 6 s with the sit landing by about 2.5 s; native TikTok text; grain matched; /ttevaluate 18/22 or better; ~08:00 GMT TikTok only.
 
 **Correction note:** the 4 Dec suggestion to start a landscape 1080p batch if this failed is withdrawn; that batch already ran (section 33, 0 of 10). Further sourcing waits on Nic.
+
+## 36. "let's start standing" still 1 QA (6 Dec, submit 1 at ~12:46 GMT; Nano Banana 2.1; Flow project "Nov 22 - 08:36", edit 8e845607; section 35 card unchanged)
+File: `incoming/2026-12-06/src/still1.jpg` (768x1376). Claude's crops: art beside the print file, every visible hand, the partner's face against both source men, the neck mark.
+
+| Gate | Result | Evidence |
+|---|---|---|
+| Room, camera, light; ULTIMAT gone; no other text | PASS | Royal-blue vertical panels, white upper wall, blue mat; pad blank |
+| Exactly two people; no gi, jacket or belt | PASS | |
+| Separation, no contact or self-touch | PASS | Partner's feet at y ~1010, ours at ~1270; partner clearly in front of the wall (wall base y ~895). Gap on the short side of the range, about 1 m |
+| Scale | PASS | Partner head to feet ~57% of the frame height; ours whole, head to feet |
+| Our man: back square, front and face hidden, long plain sleeves, shorts over leggings | PASS | Beard sliver only |
+| Exact Ryu art | PASS | Matches the print file side by side; fully readable |
+| Neck mark | PASS (soft) | Reads SHIZEN; the Z is slightly thin. Section 27 softening only if it garbles in motion |
+| Hands | PASS | Partner's left: thumb plus 4. Partner's right: partly behind our man's arm, plausible. Ours mostly hidden in front of his body |
+| Partner identity | PASS | 4x: ginger wavy hair, freckles, young face; differs from both source men; adult |
+
+Minor: the partner's grey top shows raglan seams (not a panel or logo); not a fail.
+
+**Verdict: PASS.** Video at submit 2, from 13:06 GMT, section 35 motion card UNCHANGED, start frame = still1.
+Watch item for the clip check: with a ~1 m gap, the forward scoot must stop short of our man's feet. If it touches, use the clip retry with ONE added clause: "he scoots forward only a few centimetres and stops well short of the first man's feet" (replacing the spare clause in section 35).
