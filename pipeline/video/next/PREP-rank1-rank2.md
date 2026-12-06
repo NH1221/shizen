@@ -1218,3 +1218,50 @@ For any pass, send the native full 1080p frame and the crop x offset.
 5. **e5whijLv2iY (22).** Solo, a small padded room, full body. Burned title on the wall (top left). Same room as rqlZhfhSZ_w (30). Check: no minors in frame, and the text clear of the body.
 
 **Rest skipped:** crowds or classes, talking heads, overlays over bodies, animation, competition, kids, big lettering, masks, or far-away subjects.
+
+## 35. Batch A result: h6BebVglt1g passes the room checks; parking-lot does not fit its depth; concept swapped to "let's start standing" (6 Dec)
+**Batch A verdicts (4 Dec):** 5MEgYbkkt40, p96LHyzHL0I and e5whijLv2iY (with rqlZhfhSZ_w, same room) FAIL (burned titles, third person, watermark). OBmEau2F5Vc is a backup only (posters and belt chart behind the heads, painted wall). h6BebVglt1g (720x1280, 8 s) passes the entry gate.
+- Hard cut at about 3.6 s. Take A (0 to 3.5 s): WHITE throws BLUE. Take B (3.7 to 8 s): the thrower is cut off at the right edge at 84 to 92%, so it is rejected.
+- Base: take A at 8% (`incoming/2026-12-06/src/h6BebVglt1g-08pct.jpg`, native 720x1280). One ULTIMAT logo on a single flat pad panel; no burned text, watermark or mat lettering.
+
+**C1, posted-room check: PASS** (side by side: `incoming/2026-12-06/src/C1-P14-P15-h6.jpg`).
+- Holy City (P14), the closest: dark NAVY flat wall and navy mats with white seam lines and mat logos, HIGH camera looking down, wide open-mat floor. h6: bright ROYAL BLUE vertical pad panels with a WHITE upper wall, plain royal-blue mat, chest-height camera, small room. Different gym, walls, mats, camera and composition.
+- _y8kzrk4UI8 (P15): white padded wall, dark grey mats. Coastal: white. art.of.roll: grey. No match.
+- Instinct still glances at the live grid before submit 1 (section 0 rule).
+
+**Geometry (why not the parking lot):** estimated from the frame (camera at about 1.2 m, portrait FOV about 70°): the men stand about 1.8 m from the camera and the wall is about 3.0 m away. A back-to-camera man fully in frame must be at least about 1.35 m from the camera, so the widest possible gap is about 1.4 m. The parking-lot dive needs 2 to 3 m. Same failure as sample 89 (camera too close). A 1.2 m separated stance (the P15 geometry) fits.
+
+**Concept: "let's start standing" (replication run 2 of the P15 format; the variable under test is still the payoff type, a relatable archetype).**
+- format-lab: this is deliberately the P15 format (one shot, setup line then the other man's visible action, 6 s, ambience), labelled as replication run 2 per section 29, not a new format. Job: share/comment via a recognisable gym type (the guard puller). Evidence: B (P15, one run) plus A-for-articles (Berger and Milkman) for amusement and recognisability; untested on our account. Frame-0 motion: both men bounce in their stances. Visible state change: the partner goes from standing to sitting in guard. Stranger test: "we said standing, he sat down" reads without BJJ knowledge.
+- Frame 0: both men in stances about 1.2 m apart, light bounce. Text 1 (0 to ~2.2 s): me: "let's start standing"
+- ~2.3 s: the partner (facing the camera) sits straight down onto his backside into an open guard, feet up, and scoots forward a little on his seat. Our man stops and lowers his hands. No contact. Text 2 on the sit: him:
+- Caption: "let's start standing" 🐉 who's the guard puller at your gym? #bjj #nogi #bjjhumor #rashguard #nogibjj
+- Parking-lot stays queued for a room with at least 4 m of camera-to-wall depth.
+- Backup on the same base: "light roll?" (section 19 concept).
+- Budget: still (1) + clip (1); spares: one still retry (geometry slot) and one clip retry. Pass line and falsifier: section 29 (23 h: 1+ share, save or comment, or 400+ views, with full watch of 25%+; two runs before any format verdict).
+
+### Still card (image 1 = brand/print-backs/Ryu_back.jpg; image 2 = h6BebVglt1g-08pct.jpg, full native frame, no crop)
+Edit image 2, the real photo. Image 2 is the base: keep its exact camera angle, camera height, lens, the room, the light, the phone grain and softness, and real skin texture. Image 1 is only the artwork to print. Change only these things, all in this one edit.
+The two men stand facing each other in the middle of the mat about one and a half arm's lengths apart, NOT touching, both in a ready wrestling stance before a roll. The man nearest the camera stands closer to the camera than the original men, with his back to the camera, square to it, his whole body visible from head to feet, knees bent, hips slightly back, both hands up loosely in front of his chest so they are mostly hidden by his body. He becomes a completely different, clearly adult man in his early thirties: light olive skin, short dark brown hair in a low skin fade, a short dark brown beard, dark brown eyes, straight dark eyebrows, a different face shape, nose, ears, neck and jawline from the original; broad, muscular, athletic shoulders, chest and back; barefoot, no tattoos, no jewellery, no watch, no tape. He wears a navy LONG-SLEEVE rash guard, the same navy as the background of image 1, with a crew neck and plain navy sleeves all the way down to his wrists, no logo on the shoulder and no print, logo or writing on the sleeves. He faces the other man, so the front of the shirt is not visible. On his back, the artwork from image 1 printed large exactly as drawn, centred on his spine. Above it, centred just below the collar, the gold yin-yang circle and the word SHIZEN, copied exactly from image 1 at the same small size and in the same thin letters. He wears plain black shorts over plain black leggings.
+The other man stands near the padded wall, facing the camera, his whole body visible from head to feet, in a ready stance, knees bent, both open hands up in front of him at chest height, watching the first man. He becomes a completely different, clearly adult man in his late twenties: fair skin with light freckles, short wavy light brown hair, light stubble, blue-grey eyes, a different face shape, nose, ears, neck and jawline from the original; athletic build; wearing a plain heather-grey short-sleeve rash guard with no logos, panels or writing, and plain dark navy shorts.
+Neither man wears a gi, a jacket or a belt. Neither man touches the other or himself. The white ULTIMAT lettering on the wall pad becomes plain blue pad like the rest of it. Nothing else changes: the royal-blue padded wall panels, the white wall above them and the blue mat. No text, logos or writing anywhere except the SHIZEN mark on the print. Neither man keeps his original face, and no face from image 2 may appear on anyone.
+
+**Still checks (FAIL on any one):**
+- Room: blue vertical pad panels, white upper wall, blue mat, same camera height and light; ULTIMAT gone; no other text.
+- Exactly two people; no gi, jacket or belt anywhere.
+- Separation: a clear mat gap (about 1 to 1.5 m); the partner is in front of the wall, not merged with it; no contact or self-touch.
+- Scale: both whole head to feet; the partner is plausibly smaller from distance (about half to two-thirds the frame height), not miniaturised.
+- Our man: back within about 20° of square; exact Ryu art, at least two-thirds readable; long plain sleeves; shorts over leggings; front and face hidden.
+- Neck mark: reads SHIZEN, or apply the section 27 softening workflow (does not fail the still alone).
+- Hands: every visible hand has 5 digits.
+- Partner: face differs from both source men at 4x; adult.
+- **Retry slot (still submit 2 only):** the separation phrase becomes "about one arm's length apart, the other man standing one step in front of the padded wall".
+
+### Motion card (after a passed still, at least 20 minutes later; Omni 1.1 Flash or the free model offered, 720p, the shortest length offered; cut to 6 s in the edit)
+Static locked-off phone footage of two men facing each other in their stances before a no-gi roll. From the first frame both bounce lightly on their feet. After about two seconds the man facing the camera suddenly sits straight down onto the mat on his backside into an open guard, both feet up in front of him, and scoots forward a little on his seat toward the first man, looking up at him expectantly. The man nearest the camera, back to the camera in the navy rash guard, stops bouncing and slowly lowers his hands to his sides, his shoulders dropping. The two men never touch. Real weight; he lands on his seat with his hands posting behind him; feet plant without sliding. Ambient gym sound only, no words, no music. One take, no cuts, no zoom, no change of angle; the man nearest the camera never turns around; keep both identities, the clothing and the print exactly; the print and the SHIZEN lettering never redraw; no other text or logos.
+
+**Clip checks (FAIL on any one):** frame-0 motion; the sit reads as a real guard pull with weight (no gliding, no floating, no face-first); no contact or limb errors; faces consistent; our man never turns; the print holds in every frame. Clip retry (spare): add "he sits down in one quick motion, then stays seated" if the sit is slow or repeated.
+
+**Edit and post:** cut to 6 s with the sit landing by about 2.5 s; native TikTok text; grain matched; /ttevaluate 18/22 or better; ~08:00 GMT TikTok only.
+
+**Correction note:** the 4 Dec suggestion to start a landscape 1080p batch if this failed is withdrawn; that batch already ran (section 33, 0 of 10). Further sourcing waits on Nic.
