@@ -1285,3 +1285,26 @@ Minor: the partner's grey top shows raglan seams (not a panel or logo); not a fa
 
 **Verdict: PASS.** Video at submit 2, from 13:06 GMT, section 35 motion card UNCHANGED, start frame = still1.
 Watch item for the clip check: with a ~1 m gap, the forward scoot must stop short of our man's feet. If it touches, use the clip retry with ONE added clause: "he scoots forward only a few centimetres and stops well short of the first man's feet" (replacing the spare clause in section 35).
+
+## 37. Clip 1 QA (6 Dec; Flow submit 2; 720x1280, 24 fps, 7.92 s) and a STOP-RULE event
+**Stop-rule event:** Instinct reports Flow refused the first video attempt as "unusual activity" (refunded) and the attempt was then retried. Under section 0 any warning or restriction means stop and report, so the retry should not have happened. Action: no more Flow submits today (the spare is NOT used); Instinct reports the refusal to Nic; the post is HELD until Nic acknowledges. The QA below is done so the edit is ready.
+
+| Check | Result | Evidence |
+|---|---|---|
+| Frame-0 motion | PASS | Both men bounce from frame 0 |
+| Payoff reads | PASS, with a change | Partner crouches at ~1.1 s and lands seated at ~1.4 s, hands posted behind, knees up, looking up at our man: a seated guard, not the open guard plus scoot in the card. Reads as "sat straight down" |
+| Weight, gliding, limbs | PASS | Real drop with hands posting; no float |
+| Contact | PASS | About 1 m gap throughout; no scoot |
+| Our man never turns; lowers hands | PASS | Hands down by ~1.6 s, head stays forward |
+| Print holds | PASS | Dragon and SHIZEN mark stable at 1 fps crops, 0 to 7 s |
+| Faces consistent | PASS | |
+| Tail | FAIL for use | From ~3.6 s the partner tucks into kneeling then cross-legged and looks down at his hands: drift, kills the payoff |
+
+**Verdict: PASS for 0.00 to 3.50 s (frames 0 to 83). No retry.** The sit lands earlier than the card (1.4 s, not ~2.3 s).
+- Cut: 0.00 to 3.50 s, no speed change. Length is 3.5 s, not 6 s: a second variable versus P15 (confound, logged). Chosen over keeping the drifting tail.
+- Text (native TikTok, Classic style, white, no background box), stacked, on the blue wall right of our man's head, around x 590, y 360 of 720x1280, never over a face:
+  - Line 1, 0.00 s to end: me: "let's start standing"
+  - Line 2, 1.10 s to end (as he crouches), under line 1: him:
+- Sound: the clip's own ambience if it is plain gym ambience with no words or music; otherwise no added sound. No music (rights unverified).
+- Caption: "let's start standing" 🐉 who's the guard puller at your gym? #bjj #nogi #bjjhumor #rashguard #nogibjj
+- Post: TikTok only, ~08:00 GMT, Your brand ON, manual AI label off, check whether TikTok applies its auto label and report it. Only after Nic acknowledges the Flow refusal. /ttevaluate on the cut before posting.
