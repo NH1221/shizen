@@ -484,3 +484,18 @@ The view curve is almost entirely in the first 3 h (194 by 4 h), then flat: +11 
 **Hypotheses (one run, untested):**
 1. A "technique flex" payoff (our man wins) is watchable but not shareable. A relatable gym archetype ("who's this guy at your gym?") drives shares and comments.
 2. Total watch time per view, not only the completion rate, may gate the second wave on short clips.
+
+## 6 Dec ~16:30 GMT: P16 "let's start standing" (Ryu; h6BebVglt1g room; 3.5 s; clip ambience) posted, TikTok only
+- tiktok.com/@shizenbjj/video/7716230096020884758. File queue/2026-12-06-lets-start-standing/lets-start-standing-v2.mp4 (sha256 e634a821d1a3628a...), /ttevaluate PASS 18/22. Caption exact. Your brand ON, manual AI label off. Posted once, at Nic's word after he acknowledged the Flow refusal.
+- At post: held "Only me" during TikTok content review (expected to flip to Everyone). No TikTok AI label applied yet.
+- Flow today: 2 submits used (still 1, clip 1); one video attempt was refused as "unusual activity" and refunded (stop-rule event, PREP section 37; Nic acknowledged). Spare unused.
+- **Rule:** the h6BebVglt1g room and scene are now BURNED (posted). Burned list: art.of.roll reel, Coastal Jiu Jitsu (both videos), Holy City, _y8kzrk4UI8, h6BebVglt1g.
+- Format: replication run 2 of P15 (two men, no contact, frame-0 motion, the other man's action as payoff, archetype payoff). Confounds vs P15: 3.5 s not 6 s; payoff at 1.4 s not ~2.4 s; afternoon post not ~08:00; held in review at post time.
+
+### Stats check queued (next cycle; Instinct reads live Studio, Claude logs and decides)
+- **First:** confirm the review cleared to Everyone and the time it flipped, and whether TikTok has applied an AI label. If it is still "Only me" more than ~2 h after posting, or any warning or restriction appears: stop and report to Nic.
+- **4 h read:** about 20:30 GMT 6 Dec (age counted from posting; note the Everyone time too).
+- **23 h read:** about 15:30 GMT 7 Dec.
+- **Columns** (same table as P15): views, likes, comments, shares, saves, follows, total play, average watch, full watch %, largest drop, traffic sources.
+- **Matched controls:** P15 4 h 194 v / 5.08 s / 37.3%; 23 h 205 v / 5.16 s / 38.2%; P10, P11, P14 as logged.
+- **Pass line (section 29):** at 23 h, 1+ share, save or comment, OR 400+ views, with full watch of 25%+. Two runs before any verdict on the format. Note: on a 3.5 s clip, full watch reads high by default, so judge average watch as a % of length alongside it.
