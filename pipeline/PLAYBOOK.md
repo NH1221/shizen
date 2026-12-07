@@ -499,3 +499,17 @@ The view curve is almost entirely in the first 3 h (194 by 4 h), then flat: +11 
 - **Columns** (same table as P15): views, likes, comments, shares, saves, follows, total play, average watch, full watch %, largest drop, traffic sources.
 - **Matched controls:** P15 4 h 194 v / 5.08 s / 37.3%; 23 h 205 v / 5.16 s / 38.2%; P10, P11, P14 as logged.
 - **Pass line (section 29):** at 23 h, 1+ share, save or comment, OR 400+ views, with full watch of 25%+. Two runs before any verdict on the format. Note: on a 3.5 s clip, full watch reads high by default, so judge average watch as a % of length alongside it.
+
+## 7 Dec: P16 24 h read = 0 views (distribution failure, NOT a format result). Stop rule applied
+- Instinct, ~24 h after posting at 16:33 GMT on 6 Dec: review cleared, privacy Everyone, **0 views, 0 likes, 0 comments**, no TikTok AI label.
+- Context (lifetime): level change fake (P15) 212 views / 8 likes; 4 kinds of rash guard 845/7; guess his belt 1,022/25; banning both 694/5; dress code 724/16; inner peace 691/6. Every earlier post got 200+ views; zero after a cleared review means TikTok did not distribute it at all, not even to followers.
+- **Run void:** this is not replication run 2 of the P15 format. No format verdict; the 3.5 s and archetype questions stay open.
+- **Treated as a possible restriction (stop rule):** no new posts and no Flow submits until Nic decides. Do not delete or repost P16 (a duplicate upload can look like spam and erases the evidence).
+- **Likely causes, unconfirmed:** (a) the post or account was quietly marked ineligible for For You (the 6 Dec Flow "unusual activity" refusal and the 19 Nov Instagram automation warnings both point at automated-behaviour flags on our side); (b) the review flip happened late and analytics lag (unlikely at 24 h with 0 total); (c) a post-specific content flag.
+- **Checks for Instinct, read only, one session, report exactly what each screen says:**
+  1. TikTok Studio, this post: any "Ineligible for For You", "Limited distribution" or content-check notice; the views graph by hour.
+  2. Settings > Account > Account status: any violation, restriction or warning, with date.
+  3. Open the post link in a logged-out private window: does it load publicly?
+  4. The time the post flipped to Everyone, if Studio shows it.
+  5. Whether the previous post (P15) is still gaining any views today.
+- Then report to Nic with the results. Next steps wait on his call.
