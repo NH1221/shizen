@@ -1331,3 +1331,12 @@ Static locked-off phone footage in a living room. From the first frame the man i
 
 **Clip checks:** frame-0 motion; the sit has weight (no gliding); he stays seated to the end; never turns; print holds; no limb errors.
 **Edit:** cut to 6 s with the sit landing at about 2.5 to 3.5 s. Text (TikTok Sans 600, white, thin outline, on the plain wall above his head): line 1 from 0 s: me: "i'll drill at home tonight"; line 2 "the drill:" from the start of the sit. Caption: be honest, how often does "home drilling" actually happen? 🐉 #bjj #nogi #bjjhumor #rashguard #nogibjj. /ttevaluate 18/22+. Post gated per PLAYBOOK 7 Dec (P16 re-read + Nic's app Account status).
+
+### 38a. Still v1 QA (8 Dec; Nano Banana 2.1; 768x1376; `incoming/2026-12-07/src/home-still-v1.jpg`): PASS
+- One person; back square, face and shirt front hidden; head to feet on the teal mat, ~69% of frame height.
+- Ryu art matches the print file side by side; fully readable. Long plain sleeves; shorts over leggings; barefoot; no headset.
+- Picture removed, plain beige wall; skirting, floor, mat, light and camera match the base. No text except the mark.
+- Hands held in front, hidden by the body: no visible digits to fail.
+- Neck mark reads "SHIZCN" (E garbled): section 27 softening in the edit, not a fail alone. Watch it in the clip.
+- Knees near straight rather than slightly bent: minor, the motion card starts the bounce.
+**Go:** video at submit 2, at least 20 min after the still, section 38 motion card unchanged, start frame = still v1.
